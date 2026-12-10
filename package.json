@@ -1,0 +1,7 @@
+{
+  "name": "bitchord-lossless-addon",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal Lossless FLAC Addon for BitChord (Tidal / Qobuz backend)",
+  "dependencies": {}
+}
